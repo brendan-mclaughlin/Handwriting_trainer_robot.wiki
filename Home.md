@@ -1,8 +1,8 @@
 Welcome to the Handwriting_trainer_robot wiki!
 
 ### Important Files:
-- menuDemo.ino : User interface program allowing user to create 1-5 letter words with push buttons.
-- motorDemo.ino : Program showing full wired and soldered system with stepper motors and motor controllers.
+- menuDemo.ino : User interface program allowing user to create 1-5 letter words with push buttons.[ Demo Link](https://youtube.com/shorts/bXTTlZf-oNg)
+- motorDemo.ino : Program showing full wired and soldered system with stepper motors and motor controllers. [Demo Link](https://youtube.com/shorts/w6saYF64HGQ)
 
 # Design 
 - Want to create my own writing machine in order to educate children on the correct way of writing letters.
