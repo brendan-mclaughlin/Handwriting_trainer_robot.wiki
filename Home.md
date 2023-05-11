@@ -39,4 +39,4 @@ Welcome to the Handwriting_trainer_robot wiki!
 ## Issues and Future Work
 - Shipping issues where motors were attempted to be delivered to different state. Resulted in about a 2 week delay.
 - Realized very quickly that if I used 16 pin LCD that I would not have enough digital or analog pins to create whole system. My work around was to use an I2C lcd which would require about 1/4 of the pins. By the time I realized this, I already knew that I could not finish project so I decided to have 2 demos instead. A motor demo and a LCD menu demo.
-- When wiring up LCD and stepper motor together, there is not enough power to keep both of them running. Whenever the motor runs, the LCD flashes and messages are not able to be seen. There was also not enough power to run both motors at the same time 
+- When wiring up LCD and stepper motor together, there is not enough power to keep both of them running. Whenever the motor runs, the LCD flashes and messages are not able to be seen. 
