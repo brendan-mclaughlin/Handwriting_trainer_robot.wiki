@@ -4,7 +4,11 @@ Welcome to the Handwriting_trainer_robot wiki!
 # Design 
 - Want to create my own writing machine in order to educate children on the correct way of writing letters.
 - User will be able to create their own word through push buttons and lcd. Once the user has create their selected word, machine will draw out letters according to its pre programmed path. This pre programmed path will show the user the correct way of writing letter.
+- Design Inspiration:
+![](https://github.com/brendan-mclaughlin/Handwriting_trainer_robot/blob/main/designIdea.jpg)
+
 - Mechanical Design: 
+![](https://github.com/brendan-mclaughlin/Handwriting_trainer_robot/blob/main/mechanicalCNC.png)
 
 
 
