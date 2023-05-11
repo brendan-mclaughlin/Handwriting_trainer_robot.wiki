@@ -18,8 +18,10 @@ Welcome to the Handwriting_trainer_robot wiki!
 ## Materials: 
 - Nema 17 Bipolar Steppar Motor 5V 1.33A Current Draw [Link](https://www.omc-stepperonline.com/nema-17-bipolar-1-8deg-22ncm-31oz-in-1-33a-2-8v-42x42x34mm-4-wires-17hs13-1334s)
 ### Motor Wiring Configuration 
+![](https://github.com/brendan-mclaughlin/Handwriting_trainer_robot/blob/main/motorPins.png)
 
 -  L293D Motor Controller [Link](https://www.amazon.com/Gumps-grocery-Push-Pull-Four-Channel-Driver/dp/B081GFH83P/ref=sr_1_4?hvadid=616991213234&hvdev=c&hvlocphy=9015640&hvnetw=g&hvqmt=e&hvrand=14753937553509412275&hvtargid=kwd-31122329052&hydadcr=26613_11715044&keywords=l293d+ic&qid=1681441348&sr=8-4)
+![](https://github.com/brendan-mclaughlin/Handwriting_trainer_robot/blob/main/motorControllerPins.png)
 
 ## Current State
 - Completed interface with motors and controllers, allowing for full control of individual motors
